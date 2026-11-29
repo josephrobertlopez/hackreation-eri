@@ -1,5 +1,11 @@
 # Hackreation x ERI
 
+> **Status:** Event held Oct 31, 2026. Kept as a reference kit for future accessibility hackathons.
+>
+> **Family:** Events
+>
+> **Start here:** [START-HERE.md](START-HERE.md)
+
 **Building software that connects people with disabilities to job opportunities.**
 Sat, Oct 31, 2026, Penrod, Milwaukee, [Mitobyte](https://www.meetup.com/mitobyte/events/316630269/) + [Employment Resources, Inc.](https://eri-wi.org)
 
